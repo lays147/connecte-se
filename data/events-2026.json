@@ -7491,6 +7491,34 @@
       "url": "https://www.meetup.com/pt-BR/gdgriodejaneiro/events/317658434/?eventOrigin=group_upcoming_events"
     },
     {
+      "id": "2026-12-v-sienexpi-e-viii-mostra-integrada-de-linguagens-ifpa-abaetetuba",
+      "title": "V SIENEXPI e VIII Mostra Integrada de Linguagens – IFPA Abaetetuba",
+      "city": "Abaetetuba",
+      "state": "PA",
+      "region": "Norte",
+      "type": "Congresso",
+      "modality": "Presencial",
+      "date": "09/12/2026",
+      "time": null,
+      "description": "Evento acadêmico no IFPA Abaetetuba reunindo o V SIENEXPI e a VIII Mostra Integrada de Linguagens, com foco em IA e sustentabilidade na educação amazônica.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/v-sienexpi-e-viii-mostra-integrada-de-linguagens-ifpa-583"
+    },
+    {
+      "id": "2026-12-pydata-global-2026",
+      "title": "PyData Global 2026",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Online",
+      "date": "09/12/2026",
+      "time": "08:00",
+      "description": "Edição online da conferência PyData Global 2026, com participação organizada pelo grupo PyData Rio de Janeiro.",
+      "paid": true,
+      "url": "https://www.meetup.com/pt-BR/pydata-rio/events/317164761/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2026-12-phpsp-pub",
       "title": "PHPSP Pub",
       "city": "São Paulo",
@@ -7561,6 +7589,20 @@
       "url": "https://www.meetup.com/recife-elastic-fantastics/events/317688156/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-i-conecte-2026-congresso-estudantil-de-eletronica-ciencia-e-tecnologia",
+      "title": "I CONECTE 2026 – Congresso Estudantil de Eletrônica, Ciência e Tecnologia",
+      "city": "Belém",
+      "state": "PA",
+      "region": "Norte",
+      "type": "Congresso",
+      "modality": "Presencial",
+      "date": "10/12/2026",
+      "time": null,
+      "description": "Congresso estudantil no IFPA Campus Belém com palestras, mesas-redondas e exposição de inovações tecnológicas.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/i-conecte-2026-congresso-estudantil-de-eletronica-ciencia-e-582"
+    },
+    {
       "id": "2026-12-google-devfest-agreste-26-build-secure-and-scale-in-the-agentic-era",
       "title": "Google DevFest Agreste'26 - BUILD, SECURE AND SCALE IN THE AGENTIC ERA.",
       "city": "Arapiraca",
@@ -7587,6 +7629,20 @@
       "description": "Três dias de hackathon reunindo startups, estudantes e comunidades para criar soluções de inovação para Belém e a Amazônia, com R$ 10 mil em prêmios via Pix.",
       "paid": false,
       "url": "https://comunidade.devsnorte.com/eventos/hackathon-dibb-2026-566"
+    },
+    {
+      "id": "2026-12-vi-jiepexi-jornada-integrada-de-ensino-pesquisa-extensao-e-inovacao",
+      "title": "VI JIEPEXI – Jornada Integrada de Ensino, Pesquisa, Extensão e Inovação",
+      "city": "Parauapebas",
+      "state": "PA",
+      "region": "Norte",
+      "type": "Jornada",
+      "modality": "Presencial",
+      "date": "11/12/2026",
+      "time": null,
+      "description": "Jornada acadêmica no IFPA Parauapebas com foco em Cultura Maker e Inovação Tecnológica na formação técnica e científica.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/vi-jiepexi-jornada-integrada-de-ensino-pesquisa-extensao-e-584"
     },
     {
       "id": "2026-12-devopsdays-recife",
@@ -7670,6 +7726,20 @@
       "description": "Edição especial da Agent Conf, transmitida ao vivo, mostrando a construção de agentes de IA para o setor financeiro corporativo, do zero à produção.",
       "paid": false,
       "url": "https://www.meetup.com/azureacademy/events/317663839/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2026-12-in-person-apache-kafka-x-streamhouse-meetup-dec-2026",
+      "title": "IN-PERSON Apache Kafka® x Streamhouse Meetup - DEC 2026",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "15/12/2026",
+      "time": "19:00",
+      "description": "Encontro presencial sobre o ecossistema Apache Kafka e Streamhouse, reunindo profissionais de dados e engenharia em Belo Horizonte.",
+      "paid": false,
+      "url": "https://www.meetup.com/belo-horizonte-kafka/events/317580149/?eventOrigin=group_similar_events"
     },
     {
       "id": "2026-12-phpsp-campinas-pub",

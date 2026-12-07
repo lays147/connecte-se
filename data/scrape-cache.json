@@ -12,16 +12,16 @@
     "checkedAt": "2026-12-07T16:14:36.785Z"
   },
   "https://comunidade.devsnorte.com": {
-    "hash": "6d56a64e4d923fdb1f112f5b84adaeddc900dd6c6b1b7d07bf54f99697f91d21",
-    "checkedAt": "2026-12-07T16:16:59.304Z"
+    "hash": "2c4d6a4f8259ee79ce5d9286785ccb740016f785e07ecfb5735a7be701da194f",
+    "checkedAt": "2026-12-07T18:06:28.532Z"
   },
   "https://gdg.community.dev/gdg-brasilia/": {
     "hash": "2bcf3702a51b44da410d982b6fb2774a41ace7ad843e1362a313aa2e331bec00",
     "checkedAt": "2026-12-07T16:19:46.892Z"
   },
   "https://gdg.community.dev/gdg-curitiba/": {
-    "hash": "0207b3b58f25bbb5ffd68c5a9f0295bdd0a486ab7a0fc9e6d0e8873c1f4a9419",
-    "checkedAt": "2026-12-07T16:19:57.408Z"
+    "hash": "c0fc488f1ee11519d23e13a74610ab7871b02171b667e7abb683b9c029f1877f",
+    "checkedAt": "2026-12-07T18:09:55.745Z"
   },
   "https://gdg.community.dev/gdg-floripa/": {
     "hash": "2f7761edf54d6b0bd002072f833c19b1fb2c6e3548e63a7d6bce59434b72e6fc",
@@ -52,308 +52,308 @@
     "checkedAt": "2026-12-07T16:22:36.297Z"
   },
   "https://rustlang.com.br": {
-    "hash": "3a6dcfef8e9122e74461a4020d81cbd628a9b2f3fb6697ed93d97c0e430ee354",
-    "checkedAt": "2026-12-07T16:23:40.777Z"
+    "hash": "49479e512bfebcfff823bb9f2393e3fd427ec7f9556e816459fbf3c79f741a90",
+    "checkedAt": "2026-12-07T18:13:21.660Z"
   },
   "https://soujava.org.br": {
-    "hash": "d2b75b1f05f5f521ad0b6a8ae38a02bd94b6f1d18d4520d2ba2edb1bb9a52d7f",
-    "checkedAt": "2026-11-09T15:00:06.948Z"
+    "hash": "d2a3776f056e3b32ebf386008030a52a644e31b7fe02a17204671062ee9e006b",
+    "checkedAt": "2026-12-07T18:14:08.221Z"
   },
   "https://www.datadoghq.com/events-webinars/?language=pt": {
     "hash": "4dd124ecd233e00de73ddaaa9ab9a47884b075cc61ed186382a76c48fe9882a8",
     "checkedAt": "2026-12-07T16:16:10.548Z"
   },
   "https://www.meetup.com/aws-curitiba-user-group": {
-    "hash": "cb3c939f18a0c62a4d689211338da28f1b04010371d7263bbfbbb022795d1393",
-    "checkedAt": "2026-12-07T16:05:19.893Z"
+    "hash": "10755ccfc44d556bc2c2aca9da3f25eb779d4c0721dc65ec574a4bb656436bc3",
+    "checkedAt": "2026-12-07T17:54:59.626Z"
   },
   "https://www.meetup.com/aws-go/": {
-    "hash": "4112af0953fb90f7984b6bce4aaaedee2fdf5731542b19858df77d8c6bce770e",
-    "checkedAt": "2026-12-07T16:06:05.952Z"
+    "hash": "a5f2afbeaf4812e0ea4ef6829a0df57d0d4fbefa1d3d1c6a4a7f47392c4e7a01",
+    "checkedAt": "2026-12-07T17:55:58.444Z"
   },
   "https://www.meetup.com/aws-porto-alegre": {
-    "hash": "e545790eac20ab101312ea645522a2a8f1e1de67c766ec26bfdd2a34a16bbe73",
-    "checkedAt": "2026-12-07T16:09:26.127Z"
+    "hash": "0c9c388bd065fd8718222b82a5ffd9b91b30075d56f8640702407a1dc7b32ec4",
+    "checkedAt": "2026-12-07T17:59:23.600Z"
   },
   "https://www.meetup.com/aws-ug-regiao-metropolitana-de-piracicaba": {
-    "hash": "7e1644904dc21925daf94a99ea601283f66120a0aff38d77db46bfe9a3e6f8d8",
-    "checkedAt": "2026-12-07T16:09:17.721Z"
+    "hash": "b9434a9acf54be00c60b03307915ba147c6d6534dbd6cdeadfc3ee9826ecad79",
+    "checkedAt": "2026-12-07T17:59:12.907Z"
   },
   "https://www.meetup.com/aws-user-group-abc-paulista": {
-    "hash": "e486ff0f587194bab450786b37878fb798a3e43eaa7a8078704790f319970fcd",
-    "checkedAt": "2026-12-07T15:59:49.836Z"
+    "hash": "7f539b35010419c1dea846cf9fc1eace4d693b519f9dddcb482966c45d24db6a",
+    "checkedAt": "2026-12-07T17:50:18.982Z"
   },
   "https://www.meetup.com/aws-user-group-alto-tiete": {
-    "hash": "e43cecc2be6c5c13bedc732a43a7fc7953d2e704184ecda8595fe7bb02bc8c85",
-    "checkedAt": "2026-12-07T16:00:11.307Z"
+    "hash": "beb161cb5686b5fb7e4b5242a9f960df49b898dd9d07edad3988864ae9b492d7",
+    "checkedAt": "2026-12-07T17:50:24.958Z"
   },
   "https://www.meetup.com/aws-user-group-atibaia-sp": {
-    "hash": "779f0cd9b00dede03a043bf916df6fae0f082687ad4bd32eac4a34d744dc3896",
-    "checkedAt": "2026-12-07T16:00:39.458Z"
+    "hash": "7fdb411614aac4d01d04d9147e66ebb007f1cde7f209d2779f91b9ca9f90d12f",
+    "checkedAt": "2026-12-07T17:51:04.195Z"
   },
   "https://www.meetup.com/aws-user-group-baixada-santista": {
-    "hash": "3f7275ad46ba5b67876d8b40b3bcfc4eb8088b1f4e4f6f578fe4a287cf813bd3",
-    "checkedAt": "2026-12-07T16:01:00.689Z"
+    "hash": "7671a5569b54baee90e10b41f80f692fbaea05e304a1734bbb974fbc9e85c178",
+    "checkedAt": "2026-12-07T17:51:18.926Z"
   },
   "https://www.meetup.com/aws-user-group-brasilia": {
-    "hash": "e026433b1a585c07b3cd18bd8dd126f93192160d357519d19478ea156688277e",
-    "checkedAt": "2026-12-07T16:02:24.584Z"
+    "hash": "f83c99d047ea4d124b12b43b004b10e948a6a1c2fe371df59a1cb90adbe0b676",
+    "checkedAt": "2026-12-07T17:52:47.020Z"
   },
   "https://www.meetup.com/aws-user-group-canoas": {
-    "hash": "4058631b95198c13ad0e6a319d983f8c20fa23ff6a2aba8486f8e44cdc23f2a9",
-    "checkedAt": "2026-12-07T16:02:51.055Z"
+    "hash": "f795db786a45705dd842f5c9f3f1c22eb95bfab20fc2613efc48c671d2f38558",
+    "checkedAt": "2026-12-07T17:53:12.666Z"
   },
   "https://www.meetup.com/aws-user-group-castanhal": {
-    "hash": "09ce5a2ec1ba7ca7258ebce3db15fb823b734c04b4d61491adec1fb439e40e3e",
-    "checkedAt": "2026-12-07T16:03:41.119Z"
+    "hash": "204ce0fd8c9b4fac890143a3bce05f928f4803a3718243e1664090f2a919dbc3",
+    "checkedAt": "2026-12-07T17:53:18.869Z"
   },
   "https://www.meetup.com/aws-user-group-circuito-das-aguas-paulista": {
-    "hash": "a33c8bbb77dc1ea7f73e3a8e6e8f29e9630f1ac1ce2b47fbf737a463d6531382",
-    "checkedAt": "2026-12-07T16:03:51.146Z"
+    "hash": "3abf32e6126efb8a60eaf1795846bc25225fe0677f74d560856d9a6458fc610f",
+    "checkedAt": "2026-12-07T17:53:46.690Z"
   },
   "https://www.meetup.com/aws-user-group-coracao-do-rio-grande": {
-    "hash": "4d798b860396f03ad5427b55013025df4c5bbab1181bed288bb528d37d59992e",
-    "checkedAt": "2026-12-07T16:04:12.654Z"
+    "hash": "0983e16633895a0f56befb5bf62ba7a9aa84661ef01a4af900b4e07a6ccc7797",
+    "checkedAt": "2026-12-07T17:54:09.041Z"
   },
   "https://www.meetup.com/aws-user-group-floripa": {
-    "hash": "75b414bee5c5b13dd79cb65233224d10e7a77533156a76dc8756d54d463e0105",
-    "checkedAt": "2026-12-07T16:05:37.829Z"
+    "hash": "b2f40cb094b5df3c5aba50639b937a7d66f53e5f00b7e88d4bf4cbb95b0115a8",
+    "checkedAt": "2026-12-07T17:55:11.371Z"
   },
   "https://www.meetup.com/aws-user-group-fortaleza": {
-    "hash": "74cce3a7d31b620ae88e591abf2d112f7df97965dd4a37b9046792c51074bad1",
-    "checkedAt": "2026-12-07T16:05:49.198Z"
+    "hash": "5926a98dbb4658936cbb1e9af18d03e17642908cacd518a22d459f3ac3e4bd4b",
+    "checkedAt": "2026-12-07T17:55:42.618Z"
   },
   "https://www.meetup.com/aws-user-group-interior-sp": {
-    "hash": "6dc63b02a3151fa11c4fe411b5d88499c1081b1d2627be595fc369ab06a6e456",
-    "checkedAt": "2026-12-07T16:06:19.002Z"
+    "hash": "7cf264919a38acdd0f86947cf955e79ae5e25e637f92a5a381124a23205c4883",
+    "checkedAt": "2026-12-07T17:56:07.347Z"
   },
   "https://www.meetup.com/aws-user-group-joinville": {
-    "hash": "91ef5265074258835ddf57c48199d220edc827cde817b369cdabc70406ca8b5b",
-    "checkedAt": "2026-12-07T16:07:23.686Z"
+    "hash": "3d7b6c6faf606249fed51f3c06b7b5a7ab5c531457dc13b66548cea838c5237f",
+    "checkedAt": "2026-12-07T17:57:00.130Z"
   },
   "https://www.meetup.com/aws-user-group-londrina": {
-    "hash": "2093c786b39c33d6237b456e878c095bee5d7c9d06230c7c50439194977a7efa",
-    "checkedAt": "2026-12-07T16:07:30.738Z"
+    "hash": "16ce413898b6723213845999ae63bf7db079228f104015d8a20d279cfaf568f5",
+    "checkedAt": "2026-12-07T17:57:13.434Z"
   },
   "https://www.meetup.com/aws-user-group-manaus": {
-    "hash": "efbaf4bfa1cf7fe5f1fbcb57a458e42aaf04b0f76b08279ac01655437c3dc29e",
-    "checkedAt": "2026-12-07T16:08:01.281Z"
+    "hash": "6df5ebb1b3a379da72d34338eb1c55845aa04c77f8db554daa7addb3eb14cfc8",
+    "checkedAt": "2026-12-07T17:57:19.892Z"
   },
   "https://www.meetup.com/aws-user-group-montes-claros": {
-    "hash": "e92d8b54257e9fbd2761741ac45c92bc9ee973730e1f87d571ad49ba6473a8d3",
-    "checkedAt": "2026-12-07T16:08:18.242Z"
+    "hash": "373628a301a00f492dea4a67412294d6cd1f63229772bcced89915ae8120d9a3",
+    "checkedAt": "2026-12-07T17:57:47.901Z"
   },
   "https://www.meetup.com/aws-user-group-parauapebas": {
-    "hash": "9b5e0f1666a255f997a0d8f5070a13217bf2f4a594e8316127b632bec9a5340c",
-    "checkedAt": "2026-12-07T16:08:28.128Z"
+    "hash": "5458b6598b9e45902d7f76ed1d90737457f766f681f4c9e61f108c03ea3be8a0",
+    "checkedAt": "2026-12-07T17:58:22.381Z"
   },
   "https://www.meetup.com/aws-user-group-passo-fundo": {
-    "hash": "970575bb85b93784aebd18d2b3641408ba0e4e75056f033f988ade32d7d195fe",
-    "checkedAt": "2026-12-07T16:08:36.311Z"
+    "hash": "4aa8954a6cbcfe921c10424153b97281d1cbeb4f5f68ac390c451fdc5b039274",
+    "checkedAt": "2026-12-07T17:58:28.724Z"
   },
   "https://www.meetup.com/aws-user-group-piaui": {
-    "hash": "444a39fa8404cbe9b19bc62728bf149bb5e206ae8d40bd974a170f16b8c67bf2",
-    "checkedAt": "2026-12-07T16:08:50.966Z"
+    "hash": "9237adc710c3a75369dd209377d566ab2e77a45d579a561eef8d69678047fbfc",
+    "checkedAt": "2026-12-07T17:58:35.442Z"
   },
   "https://www.meetup.com/aws-user-group-recife": {
-    "hash": "2f464d23b6695cbddfdac0149ec2e8bba375baf8b923608e2c4c7785495c2b6a",
-    "checkedAt": "2026-12-07T16:10:04.940Z"
+    "hash": "fa430a229122e2954e5e68599d04532556d7299c04d559e38b15d96e92d4889a",
+    "checkedAt": "2026-12-07T17:59:37.803Z"
   },
   "https://www.meetup.com/aws-user-group-rio": {
-    "hash": "c871b9e59201bb8ae38718f64b4657351bbbe150d420b13727eef71619bc922f",
-    "checkedAt": "2026-12-07T16:10:16.536Z"
+    "hash": "15b1a5ac77fc17dd72b112bc7588d0b268d77b3b010fe3d326f95afe6df533c2",
+    "checkedAt": "2026-12-07T17:59:50.151Z"
   },
   "https://www.meetup.com/aws-user-group-sao-lourenco": {
-    "hash": "bc457681e497b525203f06d252e64f623e41fd90090204f144e4bc9c01c43b0d",
-    "checkedAt": "2026-12-07T16:10:26.877Z"
+    "hash": "c56687d734be10c3b46c266d581e79f7c198ec10a129224ea8272a1fc6bb31c1",
+    "checkedAt": "2026-12-07T18:00:24.753Z"
   },
   "https://www.meetup.com/aws-user-group-sao-roque": {
-    "hash": "aca96e9f97403ff2e1d337369dfee50811af1cee7fdf1957ea05fdd179cff288",
-    "checkedAt": "2026-12-07T16:10:45.679Z"
+    "hash": "5f0ff2613bf10b5dc86dd3962a0e2e0ed048982ac7bf80c00c3a8984ef3f5346",
+    "checkedAt": "2026-12-07T18:00:42.799Z"
   },
   "https://www.meetup.com/aws-user-group-serido-e-sabugy": {
-    "hash": "e08a195126fe17e557787627d93c0ffe4f58d0656057f3b1324af56174f37e02",
-    "checkedAt": "2026-12-07T16:11:06.744Z"
+    "hash": "05bc857afbc6c72756050e753707a67cc6f018755df8f295192241be475ff5f8",
+    "checkedAt": "2026-12-07T18:00:49.262Z"
   },
   "https://www.meetup.com/aws-user-group-sorocaba": {
-    "hash": "8aab03d2a1ba1068f4a8ec0ad18cca282561b6ba183985a7b62fc47a583994a7",
-    "checkedAt": "2026-12-07T16:11:19.728Z"
+    "hash": "581cb551ee9eb0d9ebcc868ba686deec460d92d42c2c72f11f2a9aa0009cf3c2",
+    "checkedAt": "2026-12-07T18:01:07.138Z"
   },
   "https://www.meetup.com/aws-user-group-triangulo-mineiro": {
-    "hash": "60b3775a1900733c742edc99f6bd79d07e39d64435730946e187c85ca3ceffb2",
-    "checkedAt": "2026-12-07T16:11:30.121Z"
+    "hash": "b108871258c9774438f39a511d5c2a49be0032ea3594704bec8f23c8269eadad",
+    "checkedAt": "2026-12-07T18:01:18.940Z"
   },
   "https://www.meetup.com/aws-user-group-tupaciguara": {
-    "hash": "ff0835ab08640b9b7347480d5d3fbe4b02d0c889f816e6e18bd433c30a78c531",
-    "checkedAt": "2026-12-07T16:12:45.105Z"
+    "hash": "b883c9cf83c00058b4b1072e1c0773871d649f8eae66beb6821568b203753c2a",
+    "checkedAt": "2026-12-07T18:02:32.278Z"
   },
   "https://www.meetup.com/aws-user-group-vale-do-paraiba": {
-    "hash": "525241702e2390ede534171ca31ec982cb55d2daa90b34140f8d1b69712f8617",
-    "checkedAt": "2026-12-07T16:12:51.443Z"
+    "hash": "14741c8b3c721c02577b02b73c59ff1ceedd0a40c7a882c2aecd4a0f34333dc6",
+    "checkedAt": "2026-12-07T18:02:38.902Z"
   },
   "https://www.meetup.com/aws-usergroup-blumenau": {
-    "hash": "31c3a00a1260b806d3b9339386b120d68cd15261e9ba5ab1e881044ffb8824ee",
-    "checkedAt": "2026-12-07T16:02:14.605Z"
+    "hash": "8828c8424536cb191760e03414b572dfdca945e70a4deb44e0ce284f08550dab",
+    "checkedAt": "2026-12-07T17:52:25.573Z"
   },
   "https://www.meetup.com/aws-usergroup-oeste-e-fronteiras": {
-    "hash": "0c9f91604dbbc27cdae9a4c430cfcdbda85da2a2820c91b78316c2a7635d2b39",
-    "checkedAt": "2026-12-07T16:05:55.992Z"
+    "hash": "efc559a6cae344b14f1de4c6871f6805b78c642231cddc921dc77e932db9a73a",
+    "checkedAt": "2026-12-07T17:55:49.884Z"
   },
   "https://www.meetup.com/aws-women-user-group-goiania": {
-    "hash": "6e34c4821472f488971eaf9e40e8cb0c971ce08315552f7550f845d33ef8bfc6",
-    "checkedAt": "2026-12-07T16:13:08.998Z"
+    "hash": "ea35410080da0ff6b0d8b096c7c16fe68c611e8ca683843669633707d9643cb1",
+    "checkedAt": "2026-12-07T18:02:58.591Z"
   },
   "https://www.meetup.com/awsbelem": {
-    "hash": "6e6c4db45744cb9de886bef6ec761c9c252a4eaa5d0698f152d98179e54ec462",
-    "checkedAt": "2026-12-07T16:01:40.274Z"
+    "hash": "3b609516e1097ef78b03af2de5819e3dc00697704421817b6e55b9b792829be7",
+    "checkedAt": "2026-12-07T17:51:49.613Z"
   },
   "https://www.meetup.com/awscampinas": {
-    "hash": "220ff7c861ea2d20239d08e342437ba18cfd9e67327157ffb961378abda08845",
-    "checkedAt": "2026-12-07T16:02:40.689Z"
+    "hash": "b06efba821d7932dfd46fc40480eb461cd54dea65faae58c78b5752e6f971e4f",
+    "checkedAt": "2026-12-07T17:53:01.434Z"
   },
   "https://www.meetup.com/awsusergroupbh": {
-    "hash": "11c9dd6b50b3217d61c480b0fbd4c8712266d5420a2b6bdc6a7871560293c678",
-    "checkedAt": "2026-12-07T16:02:01.632Z"
+    "hash": "63db869e51e78b49ff25093dd011d8301db0c31b80956b36f7795bea353480ad",
+    "checkedAt": "2026-12-07T17:52:14.917Z"
   },
   "https://www.meetup.com/awsusergroupsp": {
-    "hash": "d88a16d19a16166d930178cbc5880045969c2c92fd214e29de287fb28dbf6dd0",
-    "checkedAt": "2026-12-07T16:10:37.128Z"
+    "hash": "fba443b16077ff8b65f68e006b7bd0eeb9f25c4720c56d783205ef37d254a0d5",
+    "checkedAt": "2026-12-07T18:00:34.195Z"
   },
   "https://www.meetup.com/azure-talks": {
-    "hash": "288e1ee5766a333ed2644c3f7d7d47ed2652053115e99da4650848190ef3971e",
-    "checkedAt": "2026-12-07T16:13:48.572Z"
+    "hash": "3d8fc8fa6b10a20ab210b0552bbb56fa88bfecb38e5678dcc689b880eccbba0b",
+    "checkedAt": "2026-12-07T18:03:32.607Z"
   },
   "https://www.meetup.com/azureacademy": {
-    "hash": "bee143b908597771b051821f12bf7543d202e170ca0033e470ea6765295531b2",
-    "checkedAt": "2026-12-07T16:13:24.956Z"
+    "hash": "bd9cec27d1296ac42a3eee3fc12aec61f2540a23883b8f9544ad3945ca2bf2e6",
+    "checkedAt": "2026-12-07T18:03:08.975Z"
   },
   "https://www.meetup.com/clojure-br": {
-    "hash": "d7ca1181b6896a96eaca258d54bcc610a2af7a73acc1273224172e151867d571",
-    "checkedAt": "2026-12-07T16:14:28.362Z"
+    "hash": "a643bfe020991fd491a9e56297d7ce06ff2ac69d1d9086286a3e4d96b2b61e84",
+    "checkedAt": "2026-12-07T18:04:12.070Z"
   },
   "https://www.meetup.com/cocoaheads-poa": {
-    "hash": "4b294630f17e65e77e1201d629c8e65cfa61de4ec15a3a67b484bba863f8edb3",
-    "checkedAt": "2026-12-07T16:15:05.636Z"
+    "hash": "31791606be0dda83ef6f249c140eb43aa2706fa9ce10a5361fd68fb665698975",
+    "checkedAt": "2026-12-07T18:04:54.334Z"
   },
   "https://www.meetup.com/confrariaweb3": {
     "hash": "a6274b245aacaa1c3bc1cf88f9cc97c75dd7c73af62422205723c0981963223a",
     "checkedAt": "2026-11-09T15:00:52.503Z"
   },
   "https://www.meetup.com/criciumaops": {
-    "hash": "509d862bd3147cb712d3ccda8032ed1538c8bead5855c65f45a7869f3433ffcc",
-    "checkedAt": "2026-12-07T16:04:49.866Z"
+    "hash": "93a1e917d94f64f739d1b3ee40471befad59a2186b5045e2b1337e3b666d8ea9",
+    "checkedAt": "2026-12-07T17:54:48.711Z"
   },
   "https://www.meetup.com/devops-professionals": {
-    "hash": "73da40211451c778eb1db388e0654a78ca2eb4d42e1948537978dd0ed0b0997c",
-    "checkedAt": "2026-12-07T16:16:37.523Z"
+    "hash": "e5dd75948eb43f1c5f867b4b762199436a925456b96221b74eb2c60f682fc39a",
+    "checkedAt": "2026-12-07T18:05:47.362Z"
   },
   "https://www.meetup.com/engenharia-dados-academy": {
-    "hash": "a75db93c6a0a4673bae57bf265ec5f4e2ea44ea9d2c933d8e24dc6d1d9d1b763",
-    "checkedAt": "2026-12-07T16:18:33.575Z"
+    "hash": "80f267bef03bc99d2d5523b796604ef55b12715cda5492acf31cdc705c2c3625",
+    "checkedAt": "2026-12-07T18:07:52.734Z"
   },
   "https://www.meetup.com/fiapmeetups": {
-    "hash": "75e37e7a42a200909c3e3339cee9c3f05171b4c3bdda383557431f791e6d216d",
-    "checkedAt": "2026-12-07T16:18:53.228Z"
+    "hash": "1cdabf0d4dc434a58af5ca1885b82a5392b09a19c3efd366f1fd26d44b44a4bb",
+    "checkedAt": "2026-12-07T18:08:15.746Z"
   },
   "https://www.meetup.com/fluttercwb": {
-    "hash": "ded9b7f33b2526884257de0d01f60110d35a728358b27b73cb67b4543d43c94b",
-    "checkedAt": "2026-12-07T16:19:01.751Z"
+    "hash": "f9fbe0ff4af46fd08e7c0f7161b1c609bf72995b75fa7f51842e428197749015",
+    "checkedAt": "2026-12-07T18:09:07.371Z"
   },
   "https://www.meetup.com/grupy-sp": {
-    "hash": "9afb38ce761a85275086161010a59c8be46c50dfc9253925a94e7c14416da9c0",
-    "checkedAt": "2026-12-07T16:21:36.405Z"
+    "hash": "ceb7818b4bcec8887d9566f40227ea185c157a5cc93a765531651ef7dce50430",
+    "checkedAt": "2026-12-07T18:11:28.215Z"
   },
   "https://www.meetup.com/le-wagon-rio-de-janeiro-coding-bootcamp": {
-    "hash": "b4a3fc4217d6bb2be6641e684836dcbe9651f09372fd95c66c62eea4d82f611d",
-    "checkedAt": "2026-12-07T16:22:11.630Z"
+    "hash": "dd369672b4104fecfc9662417d21c81a133edf7887a33a9bf8879a8a299a1e34",
+    "checkedAt": "2026-12-07T18:11:59.178Z"
   },
   "https://www.meetup.com/meetup-group-hafctguq": {
-    "hash": "f6176087a629f3798d355851a99ff0d07881b70a0f2bea4106b198aab4adc843",
-    "checkedAt": "2026-12-07T16:08:12.116Z"
+    "hash": "cddb1cb5da89fb17c85b42eec0aaa6f0c567a9f4657bc5727c777b49fc185405",
+    "checkedAt": "2026-12-07T17:57:25.996Z"
   },
   "https://www.meetup.com/microsoft-reactor-sao-paulo": {
-    "hash": "1c1e7dd701a4477c51b2ff9092db2c92304ef2d483ca86cbf024ecd18a1e6ebe",
-    "checkedAt": "2026-12-07T16:22:22.601Z"
+    "hash": "600980909815e1735f191199cc3445dfcdb4ad7bc7160909f797f09816e9866d",
+    "checkedAt": "2026-12-07T18:12:14.729Z"
   },
   "https://www.meetup.com/php-sp": {
-    "hash": "801ff86598453e1ef416cda373e2d908e88afbb74910e49dad235791698445a0",
-    "checkedAt": "2026-12-07T16:22:49.452Z"
+    "hash": "0382a9be335713317f9d8a3fe310af7bd8307fca0274c43cd4a21ea5eb1575f3",
+    "checkedAt": "2026-12-07T18:12:35.080Z"
   },
   "https://www.meetup.com/pt-BR/ai-devs-sp/": {
-    "hash": "df63ac11b99d0909f2c87dcbfcee2761d07280c6a1eb581383eddd7da7f7b87b",
-    "checkedAt": "2026-12-07T15:59:41.728Z"
+    "hash": "9df86c59eda137b6ff1c3462300536b01816ded683752cea735dafd6b6642564",
+    "checkedAt": "2026-12-07T17:50:12.334Z"
   },
   "https://www.meetup.com/pt-BR/aidev-saopaulo/": {
-    "hash": "591820946740b22fd5164671ac218a8b271135e2edea748a4f875e0ff8687821",
-    "checkedAt": "2026-12-07T16:24:04.213Z"
+    "hash": "4f5c5e0282630bb7161f59ffbc9601c3c449d34ffd1bb0f7ecb15bc7090f31f4",
+    "checkedAt": "2026-12-07T18:14:02.104Z"
   },
   "https://www.meetup.com/pt-br/aws-user-group-anapolis": {
-    "hash": "c1f3f25ff432fd2184cdee0287a9641b40b64625aceaec0b57517008a19b7fdc",
-    "checkedAt": "2026-12-07T16:00:29.946Z"
+    "hash": "93a788cc9bc702dc4a4a2c3cc951a84b720b144500dcd05eedaf348f452111ef",
+    "checkedAt": "2026-12-07T17:50:35.128Z"
   },
   "https://www.meetup.com/pt-BR/aws-user-group-joao-pessoa/": {
-    "hash": "97fa440bb54768a548a182ccf5e08f222b9e4669dd1a1d88d76f114ecda4fffd",
-    "checkedAt": "2026-12-07T16:06:45.794Z"
+    "hash": "c049ff451c088062b1fc9050e29152e00338fd3d81112e0e8f1ac96265fd1dc9",
+    "checkedAt": "2026-12-07T17:56:24.354Z"
   },
   "https://www.meetup.com/pt-br/aws-user-group-tucurui": {
-    "hash": "58c31b8f8749aface617379e3040cd501935ca95387bf0b4cca889433dc042cf",
-    "checkedAt": "2026-12-07T16:12:36.675Z"
+    "hash": "e167b295fbbc9cf9b18b381926a0efee8c20ee5cc9a9f02550b5874833622f26",
+    "checkedAt": "2026-12-07T18:02:25.075Z"
   },
   "https://www.meetup.com/pt-BR/craftcodeclub/": {
-    "hash": "3ca23e05fb909cac69025fcc1018c601809d73eb4378ad57681ec577d07306e2",
-    "checkedAt": "2026-12-07T16:15:40.213Z"
+    "hash": "f68ecc38ace238eeba02bb7eae70d8600871c47a562a40dda76fca83b8eb4092",
+    "checkedAt": "2026-12-07T18:05:16.658Z"
   },
   "https://www.meetup.com/pt-BR/datadog-user-group-brasil/": {
-    "hash": "26e29a6f40d4372bb6545764829e842ea88a8c68e340b8c816d6dd1eefb3a8c7",
-    "checkedAt": "2026-12-07T16:16:04.207Z"
+    "hash": "703b9ad9b5d30dad3ac343d72c3145acef3608044ede0639aaa62cb71dda440f",
+    "checkedAt": "2026-12-07T18:05:29.026Z"
   },
   "https://www.meetup.com/pt-BR/docker-rio-de-janeiro": {
-    "hash": "e2fa2122943097e17fd9173d85e28dc21b1b373a673ae50f6bfae17326807e8c",
-    "checkedAt": "2026-12-07T16:17:31.376Z"
+    "hash": "4169392259958d4f755802d5ef290f1b52cb95a2a07d503381cb3537d3be4458",
+    "checkedAt": "2026-12-07T18:07:02.331Z"
   },
   "https://www.meetup.com/pt-BR/dotnet-Sao-Paulo/": {
-    "hash": "2e6e43e9c3afb694b48265426bbddddb87bb4a4b90a58e32df0c5047b6f22776",
-    "checkedAt": "2026-12-07T15:59:14.946Z"
+    "hash": "02cb2f3446535b4d7fa7dccc5519dab8552b8716f626ff3343562636b07aa571",
+    "checkedAt": "2026-12-07T17:49:48.729Z"
   },
   "https://www.meetup.com/pt-BR/gdgriodejaneiro/": {
-    "hash": "597a12430d06bb49ddd000b50cb077b31a1bd09b03d9832dff60920441f62f78",
-    "checkedAt": "2026-12-07T16:20:50.687Z"
+    "hash": "03f49445ff00b25c3404ea790c9e36f09d911163703898734a4874f76a5ce192",
+    "checkedAt": "2026-12-07T18:10:34.907Z"
   },
   "https://www.meetup.com/pt-BR/gdgsjc/": {
-    "hash": "2c290e110e5cce6cdaab131c8f2b2cb83021bfe609063812cb2127d7a49d0352",
-    "checkedAt": "2026-12-07T16:21:00.256Z"
+    "hash": "ddf63bba47169114ba1ebefeb67849b8d577183b4dfd6bc22ecf6b08dcb69000",
+    "checkedAt": "2026-12-07T18:10:43.782Z"
   },
   "https://www.meetup.com/pt-BR/golangbr/": {
-    "hash": "c4cca0271e7f461be2ed0a19295d92b9e2d2a9bd35499251f79baf23d8680d9f",
-    "checkedAt": "2026-12-07T16:19:32.210Z"
+    "hash": "5a4bb688ad9e8957c37f097a245fff5ef3b11dfb465c26d353a1cdfe2031bc40",
+    "checkedAt": "2026-12-07T18:09:32.992Z"
   },
   "https://www.meetup.com/pt-BR/rio-de-janeiro-elastic-fantastics/": {
-    "hash": "6814d85a127c446af0db0f01169834aae3262bf5b95492daac1f5c4a823f9c90",
-    "checkedAt": "2026-12-07T16:17:59.026Z"
+    "hash": "8744f08444ae3288cddf9b836c9977f5d4cad92775cca570b36cfdf32ed4e653",
+    "checkedAt": "2026-12-07T18:07:32.857Z"
   },
   "https://www.meetup.com/pt-BR/wordpressbelohorizonte/": {
-    "hash": "62c1bb0feb49b419396fa45e065f17be5808fb77ee6134ccf9ab8388f2265c32",
-    "checkedAt": "2026-12-07T16:14:19.004Z"
+    "hash": "c125bcbf12cec75928bbd4e035788981fe9004fd9b0be21e248e588c38a56413",
+    "checkedAt": "2026-12-07T18:04:00.759Z"
   },
   "https://www.meetup.com/rladies-sao-paulo": {
-    "hash": "94c9bb801d1e1c6297aa113137060cd4377c106be418709be86acb6d5a0969c9",
-    "checkedAt": "2026-12-07T16:23:34.781Z"
+    "hash": "432a19975619371bb94a38080f2c9b78f87e50e7740e1b8ae959a78cf6a57343",
+    "checkedAt": "2026-12-07T18:13:15.273Z"
   },
   "https://www.meetup.com/soujavacampinas": {
-    "hash": "e872c612e848737cba22680e543696cea857f0d60183f1132e426d5e01db3d99",
-    "checkedAt": "2026-12-07T16:24:20.913Z"
+    "hash": "6de86ca4afa613a02ee70aa1286b95a8c1d1d8905ca8bcde7a07c81fbb642136",
+    "checkedAt": "2026-12-07T18:14:21.261Z"
   },
   "https://www.meetup.com/tubaraoops": {
-    "hash": "56901f0af1d851e96d739dd2cd7f9b7b3cbe97e30c42b9f4367cc26ca766cc42",
-    "checkedAt": "2026-12-07T16:12:18.244Z"
+    "hash": "61d3a55959276646182170716793ff8072b3366892dbbc9260ed69bcbfd3d2b2",
+    "checkedAt": "2026-12-07T18:01:54.221Z"
   },
   "https://www.meetup.com/uber-tech-latam": {
-    "hash": "063c8213816a541454f7be6476d4ef57eb3e3a4959e54826e7e9e74b41f39bed",
-    "checkedAt": "2026-12-07T16:24:32.179Z"
+    "hash": "f96fc46119d8b683d472fd33172472dfbe8e1fab4a0b56c7aa1b8afe80859771",
+    "checkedAt": "2026-12-07T18:14:39.377Z"
   },
   "https://www.meetup.com/womakerscode": {
-    "hash": "8e4a56eafc34a284c79c948c99749df05556f1964ac5ff0746f3d82916747bf6",
-    "checkedAt": "2026-12-07T16:25:06.148Z"
+    "hash": "b0a5e188d54771c477cbf3ae71cf0d52b0fc549c0f962cb74c1cd21770f0ba57",
+    "checkedAt": "2026-12-07T18:15:09.515Z"
   },
   "https://www.programaria.org": {
     "hash": "fe2a9df5f4095669f15601f5c65358048a1d848d99b5adfa667b6181908fc60a",
