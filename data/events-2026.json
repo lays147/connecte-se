@@ -7282,6 +7282,34 @@
       "url": "https://www.meetup.com/pt-BR/producttank-sao-paulo/events/317601966/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-fundamentos-da-arquitetura-de-software-capitulo-03",
+      "title": "Fundamentos da Arquitetura de Software - CAPITULO 03",
+      "city": null,
+      "state": null,
+      "region": "Centro-Oeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "07/12/2026",
+      "time": "20:00",
+      "description": "Encontro online do AWS Women User Group Goiânia sobre fundamentos de arquitetura de software, parte de uma série de capítulos temáticos.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-women-user-group-goiania/events/317370822/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-online-maratona-net-conf-2026-net-11-c-15-asp-net-core-ia-azure",
+      "title": "[Online] Maratona .NET Conf 2026: .NET 11, C# 15, ASP.NET Core, IA, Azure...",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Maratona",
+      "modality": "Online",
+      "date": "07/12/2026",
+      "time": "21:00",
+      "description": "Maratona online organizada pelo grupo .NET São Paulo cobrindo novidades do .NET 11, C# 15, ASP.NET Core, IA e Azure.",
+      "paid": false,
+      "url": "https://www.meetup.com/dotnet-sao-paulo/events/317632911/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2026-12-aws-user-groups-no-devopsdays-poa",
       "title": "AWS User Groups no DevOpsDays POA!",
       "city": "Porto Alegre",
@@ -7350,6 +7378,20 @@
       "description": "Encontro presencial sobre inteligência artificial com happy hour e networking, organizado pelo grupo Rio AI Hub em Botafogo.",
       "paid": false,
       "url": "https://www.meetup.com/pt-BR/rioai-hub/events/317583266/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-meetup-devopsdays-porto-alegre-2026",
+      "title": "Meetup DevOpsDays Porto Alegre 2026",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "08/12/2026",
+      "time": "18:00",
+      "description": "Encontro especial da comunidade DevOps de Porto Alegre com palestras técnicas e networking, substituindo a edição completa do DevOpsDays em 2026.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-porto-alegre/events/317556322/?eventOrigin=group_upcoming_events"
     },
     {
       "id": "2026-12-tdcx-porto-alegre-2026",
@@ -7435,6 +7477,20 @@
       "url": "https://www.meetup.com/pt-BR/aidev-saopaulo/events/317414190/?eventOrigin=group_upcoming_events"
     },
     {
+      "id": "2026-12-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026",
+      "title": "🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026",
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "region": "Sudeste",
+      "type": "Confraternização",
+      "modality": "Presencial",
+      "date": "09/12/2026",
+      "time": "19:30",
+      "description": "Encontro de confraternização que reúne as comunidades de tecnologia do Rio de Janeiro, como GDG Rio, CNCF Rio e Docker Rio, para celebrar o fim do ano com networking em um bar de Botafogo.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/gdgriodejaneiro/events/317658434/?eventOrigin=group_upcoming_events"
+    },
+    {
       "id": "2026-12-phpsp-pub",
       "title": "PHPSP Pub",
       "city": "São Paulo",
@@ -7475,6 +7531,34 @@
       "description": "Meetup da comunidade Codecon em Joinville, no XYZ Coworking, reunindo desenvolvedores locais para aprendizado e conexão.",
       "paid": false,
       "url": "https://eventos.codecon.dev/eventos/joinville-meetup-codecon-29"
+    },
+    {
+      "id": "2026-12-meetup-java-sao-paulo-46-founders-edition",
+      "title": "Meetup Java São Paulo (46) - Founders Edition",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "10/12/2026",
+      "time": "18:30",
+      "description": "Edição especial do Meetup Java São Paulo com foco em founders e tópicos de desenvolvimento Java, realizada presencialmente na capital paulista.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/sao-paulo-java-meetup/events/317662250/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-meetup-elastic-recife-inteligencia-artificial-acelerando-dados-e-seguranca",
+      "title": "Meetup Elastic Recife: Inteligência Artificial Acelerando Dados e Segurança",
+      "city": "Recife",
+      "state": "PE",
+      "region": "Nordeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "10/12/2026",
+      "time": "17:00",
+      "description": "Encontro da comunidade Elastic Recife sobre como a inteligência artificial pode acelerar o processamento de dados e fortalecer a segurança da informação.",
+      "paid": false,
+      "url": "https://www.meetup.com/recife-elastic-fantastics/events/317688156/?eventOrigin=group_similar_events"
     },
     {
       "id": "2026-12-google-devfest-agreste-26-build-secure-and-scale-in-the-agentic-era",
@@ -7546,6 +7630,20 @@
       "url": "https://www.meetup.com/aws-sbg-at-fametro-university-center-sede-main-campus/events/317539909/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-encontro-de-fim-de-ano-vamos-falar-de-wordpress",
+      "title": "Encontro de fim-de-ano: vamos falar de WordPress!",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "12/12/2026",
+      "time": "16:00",
+      "description": "Encontro de confraternização de fim de ano do grupo WordPress POA, com discussões sobre o CMS WordPress, realizado no Mercado Público de Porto Alegre.",
+      "paid": false,
+      "url": "https://www.meetup.com/wp-poa/events/317685856/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2026-12-online-6-aws-amplify-tire-seus-projetos-do-papel",
       "title": "[Online #6] - AWS Amplify: Tire seus projetos do papel",
       "city": null,
@@ -7560,6 +7658,20 @@
       "url": "https://www.meetup.com/aws-user-group-sorocaba/events/317370576/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-agentconf-special-edition-construindo-agentes-do-zero-a-producao",
+      "title": "AgentConf Special Edition: construindo agentes do zero à produção",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Online",
+      "date": "15/12/2026",
+      "time": "09:00",
+      "description": "Edição especial da Agent Conf, transmitida ao vivo, mostrando a construção de agentes de IA para o setor financeiro corporativo, do zero à produção.",
+      "paid": false,
+      "url": "https://www.meetup.com/azureacademy/events/317663839/?eventOrigin=group_upcoming_events"
+    },
+    {
       "id": "2026-12-phpsp-campinas-pub",
       "title": "PHPSP Campinas + PUB",
       "city": "Campinas",
@@ -7572,6 +7684,20 @@
       "description": "Encontro presencial da comunidade PHPSP Campinas em um pub local para networking e discussões sobre PHP e desenvolvimento web.",
       "paid": false,
       "url": "https://www.meetup.com/phpsp-campinas/events/317446760/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-124-aws-ug-sp-community-recap-o-que-aprendemos-no-aws-re-invent-2026",
+      "title": "124º AWS UG SP: Community Recap: O que aprendemos no AWS re:Invent 2026",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "16/12/2026",
+      "time": "18:00",
+      "description": "Encontro do AWS User Group São Paulo com um recap da comunidade sobre as novidades apresentadas no AWS re:Invent 2026.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/awsusergroupsp/events/317702867/?eventOrigin=group_similar_events"
     },
     {
       "id": "2026-12-encontro-de-ia-empresarial-em-dezembro",
@@ -7600,6 +7726,20 @@
       "description": "Confraternização e evento de tecnologia promovido pelo AWS User Group Atibaia, reunindo a comunidade local para networking e compartilhamento de conhecimento sobre cloud e tecnologia.",
       "paid": false,
       "url": "https://www.meetup.com/aws-user-group-atibaia/events/317383944/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-6-meetup-virtual-r-ladies-salvador",
+      "title": "6º Meetup Virtual R_Ladies Salvador",
+      "city": null,
+      "state": null,
+      "region": "Nordeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "19/12/2026",
+      "time": "14:00",
+      "description": "Encontro virtual da comunidade R-Ladies Salvador voltado para mulheres interessadas em ciência de dados e programação em R.",
+      "paid": false,
+      "url": "https://www.meetup.com/rladies-salvador/events/317595663/?eventOrigin=group_similar_events"
     }
   ]
 }
