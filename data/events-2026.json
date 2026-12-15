@@ -7742,6 +7742,62 @@
       "url": "https://www.meetup.com/belo-horizonte-kafka/events/317580149/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-introduzindo-a-nuvem-aws-student-builder-group-ufu",
+      "title": "Introduzindo a Nuvem - AWS Student Builder Group UFU",
+      "city": "Uberlândia",
+      "state": "MG",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "15/12/2026",
+      "time": "19:00",
+      "description": "Encontro presencial do AWS Student Builder Group na Universidade Federal de Uberlândia sobre conceitos introdutórios de computação em nuvem.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-sbg-at-fed-uni-of-uberlandia-santa-monica-campus/events/317718388/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-espaco-ux-qual-design-vai-sobreviver-a-ia",
+      "title": "Espaço UX | Qual Design vai sobreviver à IA?",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "15/12/2026",
+      "time": "20:00",
+      "description": "Evento online da comunidade TOTVS Developers discutindo o futuro do design frente aos avanços da inteligência artificial.",
+      "paid": false,
+      "url": "https://www.meetup.com/totvsdevelopers/events/317504215/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-online-microsoft-ignite-2026-principais-novidades-azure-ia-dados-pt4",
+      "title": "[Online] Microsoft Ignite 2026: principais novidades - Azure, IA, Dados... | pt4",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "15/12/2026",
+      "time": "18:00",
+      "description": "Evento online e gratuito sobre as novidades do Microsoft Ignite 2026, abordando Inteligência Artificial, Agents, Microsoft Foundry, Segurança e serviços do Azure.",
+      "paid": false,
+      "url": "https://www.meetup.com/azure-talks/events/317812714/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2026-12-ii-ciclo-tecnologico-de-ferias-da-ufopa-campus-obidos",
+      "title": "II Ciclo Tecnológico de Férias da UFOPA Campus Óbidos",
+      "city": "Óbidos",
+      "state": "PA",
+      "region": "Norte",
+      "type": "Curso",
+      "modality": "Presencial",
+      "date": "15/12/2026",
+      "time": null,
+      "description": "Oficinas sobre alternativas digitais e inovadoras para a rotina acadêmica, realizadas de 15 a 17 de dezembro de 2026 na UFOPA Campus Óbidos.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/ii-ciclo-tecnologico-de-ferias-da-ufopa-campus-obidos-599"
+    },
+    {
       "id": "2026-12-phpsp-campinas-pub",
       "title": "PHPSP Campinas + PUB",
       "city": "Campinas",
@@ -7770,6 +7826,20 @@
       "url": "https://www.meetup.com/pt-BR/awsusergroupsp/events/317702867/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-porto-alegre-bitdevs-seminario-socratico-de-bitcoin-20",
+      "title": "Porto Alegre Bitdevs - Seminário Socrático de Bitcoin #20",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "16/12/2026",
+      "time": "19:00",
+      "description": "Encontro presencial da comunidade Porto Alegre Bitdevs para discutir tópicos técnicos sobre Bitcoin em formato de seminário socrático.",
+      "paid": false,
+      "url": "https://www.meetup.com/porto-alegre-bitdevs/events/317794288/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2026-12-encontro-de-ia-empresarial-em-dezembro",
       "title": "Encontro de IA empresarial em dezembro",
       "city": null,
@@ -7782,6 +7852,20 @@
       "description": "Encontro mensal da comunidade de IA de São Paulo com palestras técnicas sobre agentes de código, segurança em IA e mais.",
       "paid": false,
       "url": "https://www.meetup.com/pt-BR/aidev-saopaulo/events/317616654/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2026-12-workshop-pratico-a-quest-progressiva-de-agentes-de-ia-em-python-com-strands",
+      "title": "Workshop Prático: A Quest Progressiva de Agentes de IA em Python com Strands",
+      "city": "Passo Fundo",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Workshop",
+      "modality": "Presencial",
+      "date": "17/12/2026",
+      "time": "16:45",
+      "description": "Workshop prático de cerca de 3 horas sobre IA agêntica em Python usando o framework Strands, com deploy no Amazon Bedrock AgentCore. Realizado presencialmente no Aliança Hub em Passo Fundo, RS.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-user-group-passo-fundo/events/317805852/?eventOrigin=group_featured_event"
     },
     {
       "id": "2026-12-confra-tech-2026",
@@ -7810,6 +7894,20 @@
       "description": "Encontro virtual da comunidade R-Ladies Salvador voltado para mulheres interessadas em ciência de dados e programação em R.",
       "paid": false,
       "url": "https://www.meetup.com/rladies-salvador/events/317595663/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-aws-re-invent-2026-re-cap-edicao-solidaria",
+      "title": "AWS re:Invent 2026 re:Cap | Edição Solidária",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "19/12/2026",
+      "time": "09:00",
+      "description": "Encontro da comunidade AWS User Group Belo Horizonte para recapitular as novidades do AWS re:Invent 2026, com troca de experiências, networking e arrecadação solidária de alimentos.",
+      "paid": false,
+      "url": "https://www.meetup.com/awsusergroupbh/events/317741369/?eventOrigin=group_upcoming_events"
     }
   ]
 }
