@@ -7908,6 +7908,76 @@
       "description": "Encontro da comunidade AWS User Group Belo Horizonte para recapitular as novidades do AWS re:Invent 2026, com troca de experiências, networking e arrecadação solidária de alimentos.",
       "paid": false,
       "url": "https://www.meetup.com/awsusergroupbh/events/317741369/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2026-12-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google",
+      "title": "Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini 4 Neon no Google",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "21/12/2026",
+      "time": "19:00",
+      "description": "Evento online do GDG São José dos Campos mostrando como desenvolver um aplicativo do DevFest usando Gemini e Neon no Google Cloud.",
+      "paid": false,
+      "url": "https://www.meetup.com/gdgsjc/events/317874068/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-online-monitoramento-e-seguranca-aplicacoes-infra-container-nuvem-18-edicao",
+      "title": "[Online] Monitoramento e Segurança - aplicações, infra, container, nuvem | 18 edição",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "21/12/2026",
+      "time": "21:00",
+      "description": "Encontro online do grupo .NET São Paulo sobre monitoramento e segurança em aplicações, infraestrutura, containers e nuvem.",
+      "paid": false,
+      "url": "https://www.meetup.com/dotnet-sao-paulo/events/317899500/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-neon-no-google",
+      "title": "Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini, Neon no Google",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "21/12/2026",
+      "time": "19:00",
+      "description": "Workshop online do GDG São José dos Campos ensinando a desenvolver um aplicativo do zero ao deploy usando Gemini e Neon no Google Cloud.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/gdgsjc/events/317874068/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-monitoramento-e-seguranca-aplicacoes-infra-container-nuvem-18-edicao",
+      "title": "Monitoramento e Segurança - aplicações, infra, container, nuvem | 18ª edição",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "22/12/2026",
+      "time": "21:00",
+      "description": "Encontro online da comunidade .NET São Paulo sobre monitoramento e segurança em aplicações, infraestrutura, containers e nuvem.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/dotnet-sao-paulo/events/317899500/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-aws-na-pratica-carreiras-e-desafios-reais-quais-sao-os-primeiros-empregos",
+      "title": "AWS na Prática: Carreiras e Desafios Reais. Quais são os primeiros empregos",
+      "city": "Londrina",
+      "state": "PR",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Híbrido",
+      "date": "29/12/2026",
+      "time": "17:00",
+      "description": "Encontro híbrido sobre carreiras em tecnologia e os primeiros empregos na área de nuvem, promovido pelo grupo AWS SBG no campus da Anhanguera em Londrina.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-sbg-at-anhanguera-university-londrina-campus/events/317874834/?eventOrigin=group_similar_events"
     }
   ]
 }
