@@ -7966,6 +7966,20 @@
       "url": "https://www.meetup.com/pt-BR/dotnet-sao-paulo/events/317899500/?eventOrigin=group_similar_events"
     },
     {
+      "id": "2026-12-aws-user-group-sergipe-meet-online",
+      "title": "AWS User Group Sergipe Meet Online",
+      "city": null,
+      "state": null,
+      "region": "Nordeste",
+      "type": "Meetup Online",
+      "modality": "Online",
+      "date": "28/12/2026",
+      "time": "19:00",
+      "description": "Encontro online do AWS User Group Sergipe para discussão de tópicos relacionados à AWS e networking entre membros.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-user-group-sergipe/events/317921134/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2026-12-aws-na-pratica-carreiras-e-desafios-reais-quais-sao-os-primeiros-empregos",
       "title": "AWS na Prática: Carreiras e Desafios Reais. Quais são os primeiros empregos",
       "city": "Londrina",
@@ -7978,6 +7992,20 @@
       "description": "Encontro híbrido sobre carreiras em tecnologia e os primeiros empregos na área de nuvem, promovido pelo grupo AWS SBG no campus da Anhanguera em Londrina.",
       "paid": false,
       "url": "https://www.meetup.com/aws-sbg-at-anhanguera-university-londrina-campus/events/317874834/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2026-12-quem-vigia-o-agente-ia-agentica-identidades-nao-humanas-e-a-governanca",
+      "title": "Quem vigia o agente? IA agêntica, identidades não humanas e a governança",
+      "city": "Vitória",
+      "state": "ES",
+      "region": "Sudeste",
+      "type": "Meetup Online",
+      "modality": "Online",
+      "date": "29/12/2026",
+      "time": "19:00",
+      "description": "Palestra online do capítulo OWASP Vitória-ES sobre governança de IA agêntica e identidades não humanas em sistemas de segurança.",
+      "paid": false,
+      "url": "https://www.meetup.com/owasp-capixaba/events/317919939/?eventOrigin=group_similar_events"
     }
   ]
 }
