@@ -1,6 +1,76 @@
 {
   "Janeiro": [
     {
+      "id": "2027-01-database-weekend-2027-1a-edicao-sql-server-postgresql-mysql",
+      "title": "Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL...",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "03/01/2027",
+      "time": "15:00",
+      "description": "Evento online gratuito dedicado a bancos de dados como SQL Server, PostgreSQL e MySQL, organizado pela comunidade .NET São Paulo.",
+      "paid": false,
+      "url": "https://www.meetup.com/dotnet-sao-paulo/events/317945748/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-redes-e-infra-no-azure-o-exame-az-700-em-detalhes-2-edicao",
+      "title": "Redes e Infra no Azure: o exame AZ-700 em detalhes! | 2ª edição",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup Online",
+      "modality": "Online",
+      "date": "04/01/2027",
+      "time": "21:00",
+      "description": "Evento online da comunidade DevOps Professionals voltado ao estudo aprofundado do exame de certificação AZ-700, sobre redes e infraestrutura no Azure.",
+      "paid": false,
+      "url": "https://www.meetup.com/devops-professionals/events/317931146/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-online-redes-e-infra-no-azure-o-exame-az-700-em-detalhes-2-edicao",
+      "title": "[Online] Redes e Infra no Azure: o exame AZ-700 em detalhes! | 2ª edição",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "05/01/2027",
+      "time": "21:00",
+      "description": "Encontro online da comunidade DevOps Professionals sobre infraestrutura e redes no Azure, com foco no exame de certificação AZ-700.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/devops-professionals/events/317931146/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-maratona-net-conf-2026-net-11-c-15-asp-net-core-ia-azure",
+      "title": "Maratona .NET Conf 2026: .NET 11, C# 15, ASP.NET Core, IA, Azure...",
+      "city": null,
+      "state": null,
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Online",
+      "date": "06/01/2027",
+      "time": "21:00",
+      "description": "Maratona online sobre as novidades do .NET 11, C# 15, ASP.NET Core, IA e Azure, promovida pela comunidade .NET São Paulo.",
+      "paid": false,
+      "url": "https://www.meetup.com/dotnet-sao-paulo/events/317901238/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-riotech-happy-hour",
+      "title": "RioTech Happy Hour",
+      "city": "Rio de Janeiro",
+      "state": "RJ",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "06/01/2027",
+      "time": "18:00",
+      "description": "Encontro informal promovido pela comunidade RioTech para networking e troca de experiências entre profissionais de tecnologia, em um bar no Rio de Janeiro.",
+      "paid": false,
+      "url": "https://www.meetup.com/rio-tech/events/317702541/?eventOrigin=group_similar_events"
+    },
+    {
       "id": "2027-01-united-hacks-v8",
       "title": "United Hacks V8",
       "city": null,
@@ -13,9 +83,207 @@
       "description": "Oitava edição do hackathon online da Hack United, para estudantes a partir de 13 anos. A cerimônia de abertura é em 8 de janeiro e as submissões vão até 10 de janeiro.",
       "paid": false,
       "url": "https://unitedhacksv8.devpost.com/"
+    },
+    {
+      "id": "2027-01-feira-do-empreendedor-2027-fe27",
+      "title": "Feira do Empreendedor 2027 (FE27)",
+      "city": "Belém",
+      "state": null,
+      "region": "Norte",
+      "type": "Feira",
+      "modality": "Presencial",
+      "date": "13/01/2027",
+      "time": null,
+      "description": "Feira do Empreendedor 2027, promovida pelo Sebrae Pará, acontece de 13 a 16 de janeiro de 2027 no Hangar, em Belém, com inscrição gratuita.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/feira-do-empreendedor-2027-fe27-625"
+    },
+    {
+      "id": "2027-01-encontro-de-ia-empresarial-em-janeiro",
+      "title": "Encontro de IA empresarial em janeiro",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "14/01/2027",
+      "time": "18:30",
+      "description": "Encontro presencial do grupo São Paulo AI Developer Group voltado para discussões sobre inteligência artificial aplicada a negócios e empresas.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/aidev-saopaulo/events/318005172/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-phpsp-pub",
+      "title": "PHPSP Pub",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "14/01/2027",
+      "time": "19:00",
+      "description": "Encontro presencial mensal da comunidade PHP de São Paulo em formato de pub, reunindo networking, discussões sobre PHP, Agile e mercado de TI.",
+      "paid": false,
+      "url": "https://www.meetup.com/php-sp/events/317734576/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2027-01-056-re-cap-do-aws-re-invent-2026",
+      "title": "#056 - re:Cap do AWS re:Invent 2026",
+      "city": "Goiânia",
+      "state": "GO",
+      "region": "Centro-Oeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "23/01/2027",
+      "time": "08:58",
+      "description": "Encontro presencial promovido pelo AWS User Group Goiânia para recapitular as novidades apresentadas no AWS re:Invent 2026.",
+      "paid": false,
+      "url": "https://www.meetup.com/aws-go/events/317764041/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-devopsdays-vitoria",
+      "title": "DevOpsDays Vitória",
+      "city": "Vitória",
+      "state": "ES",
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "23/01/2027",
+      "time": null,
+      "description": "Edição local da DevOpsDays em Vitória, parte da série mundial de conferências sobre cultura e práticas DevOps.",
+      "paid": true,
+      "url": "https://devopsdays.org/events/2027-vitoria"
+    },
+    {
+      "id": "2027-01-minicurso-de-ferias-fundamentos-iniciais-de-matematica-para-machine-learning",
+      "title": "Minicurso de Férias: Fundamentos Iniciais de Matemática para Machine Learning",
+      "city": "Santarém",
+      "state": null,
+      "region": "Norte",
+      "type": "Curso",
+      "modality": "Presencial",
+      "date": "25/01/2027",
+      "time": null,
+      "description": "Minicurso presencial de férias oferecido pela UFOPA/ICED em Santarém, com 20 horas de conteúdo sobre estatística, probabilidade, álgebra linear, programação e cálculo aplicados a machine learning.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/minicurso-de-ferias-fundamentos-iniciais-de-matematica-para-616"
+    },
+    {
+      "id": "2027-01-clojure-floripa-1",
+      "title": "Clojure Floripa #1",
+      "city": "Florianópolis",
+      "state": "SC",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "28/01/2027",
+      "time": "18:30",
+      "description": "Encontro inaugural do Clojure Floripa com palestras sobre dicas práticas de Clojure e modelagem de dados, seguido de bate-papo entre os participantes.",
+      "paid": false,
+      "url": "https://www.meetup.com/clojure-br/events/317837724/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2027-01-microsoft-ignite-localhost-sao-paulo-at-the-microsoft-office",
+      "title": "Microsoft Ignite //localhost: São Paulo, at the Microsoft office",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "29/01/2027",
+      "time": "09:00",
+      "description": "Edição local do Microsoft Ignite //localhost realizada no escritório da Microsoft em São Paulo, reunindo a comunidade tech para discutir novidades da Microsoft.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/ms-ignite-localhost/events/317753800/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-microsoft-ignite-localhost-sao-paulo",
+      "title": "Microsoft Ignite //localhost: São Paulo",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "29/01/2027",
+      "time": "09:00",
+      "description": "Edição local do Microsoft Ignite realizada no escritório da Microsoft em São Paulo, reunindo a comunidade tech para discutir novidades da Microsoft.",
+      "paid": false,
+      "url": "https://www.meetup.com/ms-ignite-localhost/events/317753800/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-aws-ug-sp-presencial-linuxfest-install-2027",
+      "title": "AWS UG SP [Presencial] LinuxFest Install 2027",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "30/01/2027",
+      "time": "08:30",
+      "description": "Evento presencial do AWS User Group São Paulo focado em instalação e configuração de sistemas Linux, parte da LinuxFest 2027.",
+      "paid": false,
+      "url": "https://www.meetup.com/pt-BR/awsusergroupsp/events/317707701/?eventOrigin=group_similar_events"
+    },
+    {
+      "id": "2027-01-microsoft-ignite-localhost-porto-alegre",
+      "title": "Microsoft Ignite //localhost: Porto Alegre",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "30/01/2027",
+      "time": "13:30",
+      "description": "Encontro da comunidade Microsoft Ignite //localhost em Porto Alegre, reunindo profissionais de tecnologia para discutir novidades do ecossistema Microsoft. O evento acontece no TECNOPUC, em Porto Alegre - RS.",
+      "paid": false,
+      "url": "https://www.meetup.com/ms-ignite-localhost/events/317755840/?eventOrigin=group_similar_events"
+    }
+  ],
+  "Fevereiro": [
+    {
+      "id": "2027-02-phpsp-pub",
+      "title": "PHPSP Pub",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "11/02/2027",
+      "time": "19:00",
+      "description": "Encontro presencial mensal da comunidade PHP de São Paulo em formato de pub, reunindo networking, discussões sobre PHP, Agile e mercado de TI.",
+      "paid": false,
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcdbpb/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2027-02-aws-student-community-day-belem",
+      "title": "AWS Student Community Day Belém",
+      "city": "Belém",
+      "state": null,
+      "region": "Norte",
+      "type": "Summit",
+      "modality": "Não informado",
+      "date": "13/02/2027",
+      "time": null,
+      "description": "Primeiro evento desse formato na Região Norte, reunindo um dia inteiro de palestras técnicas sobre computação em nuvem, organizado pelos AWS Student Builder Groups de Belém.",
+      "paid": false,
+      "url": "https://comunidade.devsnorte.com/eventos/aws-student-community-day-belem-605"
     }
   ],
   "Março": [
+    {
+      "id": "2027-03-phpsp-pub",
+      "title": "PHPSP Pub",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "11/03/2027",
+      "time": "19:00",
+      "description": "Encontro presencial mensal da comunidade PHP de São Paulo em formato de pub, reunindo networking, discussões sobre PHP, Agile e mercado de TI.",
+      "paid": false,
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcfbpb/?eventOrigin=group_upcoming_events"
+    },
     {
       "id": "2027-03-gitex-ai-latam",
       "title": "GITEX AI LATAM",
@@ -33,6 +301,34 @@
   ],
   "Abril": [
     {
+      "id": "2027-04-phpsp-pub",
+      "title": "PHPSP Pub",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Meetup",
+      "modality": "Presencial",
+      "date": "08/04/2027",
+      "time": "19:00",
+      "description": "Encontro presencial mensal da comunidade PHP de São Paulo em formato de pub, reunindo networking, discussões sobre PHP, Agile e mercado de TI.",
+      "paid": false,
+      "url": "https://www.meetup.com/php-sp/events/jtztdtykcgblb/?eventOrigin=group_upcoming_events"
+    },
+    {
+      "id": "2027-04-south-summit-brazil-2027",
+      "title": "South Summit Brazil 2027",
+      "city": "Porto Alegre",
+      "state": "RS",
+      "region": "Sul",
+      "type": "Summit",
+      "modality": "Presencial",
+      "date": "14/04/2027",
+      "time": null,
+      "description": "South Summit Brazil reúne startups, investidores e empresas em Porto Alegre para três dias de palestras, networking e negócios no Cais Embarcadero.",
+      "paid": true,
+      "url": "https://www.southsummit.io/e/brazil-2027/en"
+    },
+    {
       "id": "2027-04-women-in-tech-global-summit-2027",
       "title": "Women in Tech Global Summit 2027",
       "city": "Rio de Janeiro",
@@ -49,6 +345,20 @@
   ],
   "Maio": [
     {
+      "id": "2027-05-trends-sao-paulo-2027",
+      "title": "Trends São Paulo 2027",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "04/05/2027",
+      "time": null,
+      "description": "Evento de tecnologia e negócios do Agile Trends, reunindo cases reais de transformação digital e liderança em tecnologia em São Paulo.",
+      "paid": true,
+      "url": "https://doity.com.br/agile-trends-2027"
+    },
+    {
       "id": "2027-05-gramado-summit-2027",
       "title": "Gramado Summit 2027",
       "region": "Sul",
@@ -60,6 +370,34 @@
       "url": "https://www.blueticket.com.br/evento/40709/gramado-summit-2027",
       "city": "Gramado",
       "state": "RS"
+    },
+    {
+      "id": "2027-05-devopsdays-belo-horizonte",
+      "title": "DevOpsDays Belo Horizonte",
+      "city": "Belo Horizonte",
+      "state": "MG",
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "15/05/2027",
+      "time": null,
+      "description": "Edição local da DevOpsDays em Belo Horizonte, reunindo profissionais de DevOps para palestras e discussões.",
+      "paid": true,
+      "url": "https://devopsdays.org/events/2027-belo-horizonte"
+    },
+    {
+      "id": "2027-05-xxiii-simposio-brasileiro-de-sistemas-de-informacao-sbsi-2027",
+      "title": "XXIII Simpósio Brasileiro de Sistemas de Informação (SBSI 2027)",
+      "city": "Campo Grande",
+      "state": "MS",
+      "region": "Centro-Oeste",
+      "type": "Simpósio",
+      "modality": "Presencial",
+      "date": "17/05/2027",
+      "time": null,
+      "description": "O SBSI 2027 reunirá pesquisadores, estudantes e profissionais para discutir sistemas de informação e inteligência artificial, com foco em transições sustentáveis. O evento será realizado na Universidade Federal de Mato Grosso do Sul, em Campo Grande.",
+      "paid": true,
+      "url": "https://sbsi.sbc.org.br"
     }
   ],
   "Junho": [
@@ -95,6 +433,20 @@
   ],
   "Agosto": [
     {
+      "id": "2027-08-47-congresso-da-sociedade-brasileira-de-computacao-csbc-2027",
+      "title": "47º Congresso da Sociedade Brasileira de Computação (CSBC 2027)",
+      "city": "Manaus",
+      "state": "AM",
+      "region": "Norte",
+      "type": "Congresso",
+      "modality": "Presencial",
+      "date": "01/08/2027",
+      "time": null,
+      "description": "O maior evento científico de Computação da América Latina, reunindo pesquisadores, professores, estudantes e profissionais para discutir o tema 'Computação para a Vida: Ciência & Transformação'.",
+      "paid": true,
+      "url": "https://csbc.sbc.org.br/"
+    },
+    {
       "id": "2027-08-devopsdays-curitiba",
       "title": "DevOpsDays Curitiba",
       "city": "Curitiba",
@@ -120,6 +472,48 @@
       "url": "https://rioinnovationweek.com.br/",
       "city": "Rio de Janeiro",
       "state": "RJ"
+    },
+    {
+      "id": "2027-08-febraban-tech-2027",
+      "title": "FEBRABAN TECH 2027",
+      "city": "São Paulo",
+      "state": "SP",
+      "region": "Sudeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "24/08/2027",
+      "time": null,
+      "description": "O maior evento de tecnologia e inovação do setor financeiro brasileiro, reunindo líderes de bancos, tecnologia e inovação no Distrito Anhembi.",
+      "paid": true,
+      "url": "https://www.febrabantech.com/"
+    },
+    {
+      "id": "2027-08-startup-summit-2027",
+      "title": "Startup Summit 2027",
+      "city": "Florianópolis",
+      "state": "SC",
+      "region": "Sul",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "25/08/2027",
+      "time": null,
+      "description": "10ª edição do Startup Summit, o maior evento de startups do Brasil, reunindo founders, investidores e empresas no CentroSul em Florianópolis.",
+      "paid": true,
+      "url": "https://www.startupsummit.com.br/pt#cadastro"
+    },
+    {
+      "id": "2027-08-trends-gov-2027",
+      "title": "Trends Gov 2027",
+      "city": "Brasília",
+      "state": "DF",
+      "region": "Centro-Oeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "30/08/2027",
+      "time": null,
+      "description": "Edição do Agile Trends voltada ao setor público, com cases de transformação digital e gestão ágil em órgãos governamentais, realizada em Brasília.",
+      "paid": true,
+      "url": "https://doity.com.br/agile-trends-gov-2027"
     }
   ],
   "Setembro": [
@@ -136,6 +530,22 @@
       "description": "(Inscrições gratuitas e vagas limitadas)Onde quem decide, encontra quem entrega.",
       "paid": false,
       "url": "https://lu.ma/sa38yk1r"
+    }
+  ],
+  "Dezembro": [
+    {
+      "id": "2027-12-devopsdays-recife",
+      "title": "DevOpsDays Recife",
+      "city": "Recife",
+      "state": "PE",
+      "region": "Nordeste",
+      "type": "Conferência",
+      "modality": "Presencial",
+      "date": "11/12/2027",
+      "time": null,
+      "description": "Edição local da DevOpsDays em Recife, parte da série global de eventos sobre DevOps.",
+      "paid": true,
+      "url": "https://devopsdays.org/events/2027-recife"
     }
   ]
 }
